@@ -11,8 +11,8 @@ Being one of the largest online shopping interfaces in the UAE, Quoodo has been 
 Quoodo follows a superior quality-conscious approach, ensuring to deliver quality products to our customers. For this, our supply chains are strictly monitored following all the food safety protocols. Quoodo gives no space for quality breaches and offers customers the best fresh seafood online available in the market through our easy and convenient home shopping platforms. Download the Quoodo app now and order your favorite frozen seafood at home.
 
  
+https://www.quoodo.com/seafood
 
-Order your Favorite Seafood at Ease
  
 
 At local shops you have to wait, until the fish is cut, cleaned and packed, Quoodo makes shopping for fresh seafood easy and convenient. When you buy seafood online of your choice, it can be put in the cart with convenient payment options available. Customers also can opt for express delivery or schedule a delivery at their convenience when it comes to buying fresh seafood. Detailed product description will be available on the website/app for customers to ensure they are picking the right products.
